@@ -1,3 +1,10 @@
+## [7.1.32](https://github.com/adobe/helix-markdown-support/compare/v7.1.31...v7.1.32) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update dependency mdast-util-to-hast to v13.2.2 ([#424](https://github.com/adobe/helix-markdown-support/issues/424)) ([f5250eb](https://github.com/adobe/helix-markdown-support/commit/f5250eb01a8e0a34f38dc6e11b5dd78ee4e87140))
+
 ## [7.1.31](https://github.com/adobe/helix-markdown-support/compare/v7.1.30...v7.1.31) (2026-11-24)
 
 
