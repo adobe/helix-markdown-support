@@ -1,6 +1,6 @@
 {
   "name": "@adobe/helix-markdown-support",
-  "version": "7.1.32",
+  "version": "7.1.33",
   "description": "Helix Markdown Support",
   "type": "module",
   "scripts": {

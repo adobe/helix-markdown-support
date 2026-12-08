@@ -1,3 +1,10 @@
+## [7.1.33](https://github.com/adobe/helix-markdown-support/compare/v7.1.32...v7.1.33) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update dependency hast-util-to-html to v9.0.7 ([#426](https://github.com/adobe/helix-markdown-support/issues/426)) ([820c442](https://github.com/adobe/helix-markdown-support/commit/820c442c40ff01ac45e6d1ceb96fb9fd8178cd00))
+
 ## [7.1.32](https://github.com/adobe/helix-markdown-support/compare/v7.1.31...v7.1.32) (2026-12-01)
 
 
