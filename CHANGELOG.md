@@ -1,3 +1,10 @@
+## [7.1.35](https://github.com/adobe/helix-markdown-support/compare/v7.1.34...v7.1.35) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** update dependency js-yaml to v5.6.0 ([#430](https://github.com/adobe/helix-markdown-support/issues/430)) ([b3561a0](https://github.com/adobe/helix-markdown-support/commit/b3561a08c29a403fd47bb5802f6d3df8b32764a2))
+
 ## [7.1.34](https://github.com/adobe/helix-markdown-support/compare/v7.1.33...v7.1.34) (2026-12-22)
 
 
